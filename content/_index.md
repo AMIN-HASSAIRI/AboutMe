@@ -35,7 +35,7 @@ sections:
       title: '📚 My Research'
       subtitle: ''
       text: |-
-        Amin focuses on advancing the application of Artificial Intelligence and Machine Learning across a range of domains, including Automatic Speech Recognition, Medical Image Processing, and AI-driven music technologies. His work involves developing innovative solutions that enable machines to understand, generate, and interact with complex data in meaningful ways.
+        Amin focuses on advancing the application of Artificial Intelligence and Machine Learning across a range of domains, including Automatic Speech Recognition and AI-driven music technologies. His work involves developing innovative solutions that enable machines to understand, generate, and interact with complex data 2.0 in meaningful ways.
 
         Amin combines both qualitative and quantitative methods to explore how AI can enhance our understanding of human communication, creativity, and health. His research seeks to contribute to the development of intelligent systems that are not only effective but also ethically aligned with real-world applications.
 
