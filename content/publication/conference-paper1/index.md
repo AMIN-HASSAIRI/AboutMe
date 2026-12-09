@@ -1,5 +1,5 @@
 ---
-title: 'CONFORMER-BASED AUTOMATIC SPEECH RECOGNITION FOR ARABIC DIALECTS'
+title: 'Cross-lingual Transfer Learning Experiments for Arabic ASR'
 
 # Authors
 # If you created a profile for a user (e.g. the default `admin` user), write the username (folder name) here
@@ -13,11 +13,11 @@ author_notes:
   - 'Equal contribution'
   - 'Equal contribution'
 
-date: '2025-01-31T00:00:00Z'
+date: '2025-11-26T00:00:00Z'
 doi: ''
 
 # Schedule page publish date (NOT publication's date).
-publishDate: '2025-01-31T00:00:00Z'
+publishDate: '2025-11-26T00:00:00Z'
 
 # Publication type.
 # Accepts a single type but formatted as a YAML list (for Hugo requirements).
@@ -25,16 +25,16 @@ publishDate: '2025-01-31T00:00:00Z'
 publication_types: ['conference-paper']
 
 # Publication name and optional abbreviated publication name.
-publication: In *3rd Workshop on Intelligent Infocommunication Networks, Systems and Services, 2025*
-publication_short: In *3rd Workshop on Intelligent Infocommunication Networks, Systems and Services, 2025*
+publication: International Conference on Speech Technology and Human-Computer Dialogue (SpeD), 2025*
+publication_short: International Conference on Speech Technology and Human-Computer Dialogue (SpeD), 2025*
 
-abstract: Automatic Speech Recognition has shown a significant upward trend in recent years. This paper investigates an ASR system for the Arabic language, developed using the Conformer-CTC character-based model within the NeMo framework. The system leverages the latest deep learning techniques, focusing on the conformer architecture combined with Connectionist Temporal Classification for sequence-to-sequence learning. The model is supervised, using labeled training data to map the input audio to text. The Mozilla Common Voice 11.0 dataset, which offers diverse spoken Arabic samples, is used for training. This paper details the model training process, including configuration setup, data processing, and optimization strategies. The performance of the model is evaluated, offering insights into the challenges and effectiveness of the Conformer-CTC character-based model for Arabic speech recognition tasks.
+abstract: Automatic Speech Recognition (ASR) for low-resource languages such as Arabic remains a challenging task due to the scarcity of annotated data and linguistic diversity. This paper explores the development of Arabic ASR models using the Mozilla Common Voice 11.0 Arabic dataset. We train models from scratch and investigate cross-lingual transfer learning using pretrained Conformer models trained on high-resource languages, specifically English and French. Through a series of experiments involving language and domain adaptation, we evaluate the performance gains from leveraging pretrained models versus training from scratch. Our findings demonstrate that transfer learning significantly improves model performance, especially in scenarios with limited Arabic training data. Word Error Rate (WER) comparisons reveal that models initialized with English pretrained weights yield better generalization and lower WERs compared to both scratch-trained and French-initialized models, highlighting the importance of source language selection in cross-lingual ASR. This work contributes to the understanding of eﬀicient transfer strategies for Arabic ASR and underscores the potential of multilingual pretraining for low-resource language modeling.
 
 # Summary. An optional shortened abstract.
-summary: The goal of this work is to develop an Automatic Speech Recognition (ASR) system for the Arabic language using advanced deep learning techniques. Specifically, a Conformer-CTC character-based model is implemented within the NeMo framework. The system leverages the latest advances in sequence-to-sequence learning, combining the conformer architecture with Connectionist Temporal Classification (CTC) to map audio input to text. The model is trained using labeled data from the Mozilla Common Voice 11.0 dataset, which includes diverse Arabic speech samples. The paper discusses the training process, including data preprocessing, configuration, and optimization strategies. The effectiveness of the Conformer-CTC model is evaluated, providing insights into its potential and challenges for Arabic speech recognition tasks.
+summary: The paper explores the use of cross-lingual transfer learning to improve Automatic Speech Recognition (ASR) for Arabic, a low-resource language with limited annotated speech data. Using the Mozilla Common Voice 11.0 Arabic dataset, the authors compare models trained from scratch with pretrained Conformer models originally trained on English and French. They evaluate different architectures, including Conformer-CTC, Fast Conformer-CTC, and Fast Conformer-Transducer. To adapt the pretrained models to Arabic, they replace the original tokenizers and embedding layers with Arabic Byte-Pair Encoding (BPE) tokenizers. The experimental results demonstrate that transfer learning significantly improves recognition accuracy compared with training from scratch. English-pretrained models consistently outperform French-pretrained models, highlighting the importance of source language selection. Among all evaluated models, the English-pretrained Fast Conformer-Transducer achieves the best performance, with a Word Error Rate (WER) of 24.46% and a Character Error Rate (CER) of 9.56% on the test set. The findings also show that larger models and Transducer decoders provide better recognition accuracy and faster convergence, although they introduce additional computational complexity. Overall, the study demonstrates that cross-lingual transfer learning is an effective approach for improving Arabic ASR performance, particularly when using pretrained English models and efficient Conformer architectures.
 
 tags:
-  - ASR, CONFORMER-CTC, CHARACTER-BASED, ARABIC LANGUAGE, DEEP LEARNING.
+  - ARABIC ASR, LOW-RESOURCE LANGUAGES, TRANSFER LEARNING, CONFORMER MODELS, CROSS-LINGUAL, MOZILLA COMMON VOICE
 
 # Display this page in the Featured widget?
 featured: true
@@ -44,7 +44,7 @@ featured: true
 # - name: Custom Link
 #   url: http://example.org
 
-url_pdf: 'https://doi.org/10.3311/WINS2025-004'
+url_pdf: 'https://doi.org/10.1109/SpeD67700.2025.11252407'
 url_code: ''
 url_dataset: ''
 url_poster: ''
