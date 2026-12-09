@@ -20,7 +20,7 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: Machine & Deep Learning Scientist | Musician | Oud Player
+role: AI Scientist | Data Player | Oud Player
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
@@ -44,7 +44,7 @@ profiles:
   - icon: academicons/google-scholar
     url: https://scholar.google.com/
   - icon: academicons/orcid
-    url: https://orcid.org/
+    url: https://orcid.org/0009-0008-1914-8693
 
 interests:
   - Artificial Intelligence
@@ -185,7 +185,7 @@ skills:
     items:
       - name: Python
         description: ''
-        percent: 80
+        percent: 100
         icon: code-bracket
       - name: Data Science
         description: ''
@@ -279,4 +279,4 @@ awards:
 
 ## About Me
 
-Amin HASSAIRI is a lifelong learner with a passion for both music and technology. He is currently pursuing a Master’s degree in Artificial Intelligence & Data Science at BME University’s Faculty of Electrical Engineering & Informatics (Budapest, Hungary). Amin’s research interests include, but are not limited to, automatic speech recognition, medical image processing, and the application of AI in music.
+Amin HASSAIRI is a lifelong learner with a passion for both music and technology. He is currently pursuing a Master’s degree in Artificial Intelligence & Data Science at BME University’s Faculty of Electrical Engineering & Informatics (Budapest, Hungary). Amin’s research interests include, but are not limited to, automatic speech recognition and the application of AI in music.
